@@ -9,7 +9,7 @@
     "deploy": "vite build && gh-pages -d dist -b gh-pages -f --dotfiles -m 'deploy glossary app'"
   },
   "dependencies": {
-    "@carbon/react": "^1.90.0",
+    "@carbon/react": "^1.122.1",
     "@carbon/styles": "^1.89.0",
     "@ibm/plex": "^6.4.1",
     "react-markdown": "^9.1.0",
